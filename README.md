@@ -68,3 +68,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Pooja%20Dhulgande&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=18" width="100%" />
 </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Aspiring+Software+Developer;Learning+%7C+Building+%7C+Growing" />
+</p>
