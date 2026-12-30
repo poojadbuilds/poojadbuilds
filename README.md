@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Pooja</h1>
 
-<!--
-**poojadbuilds/poojadbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Aspiring Developer | Creative Thinker | Tech Explorer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Welcome to my GitHub Profile!
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Engineering Student
+- 🌱 Learning programming and web development
+- 💡 Interested in building creative projects
+- 🚀 Exploring new technologies
+
+## 🎯 My Goals
+
+- Improve my programming skills
+- Build real-world projects
+- Contribute to open-source projects
+
+---
+
+<p align="center">
+  <b>Learning • Building • Growing 🚀</b>
+</p>
