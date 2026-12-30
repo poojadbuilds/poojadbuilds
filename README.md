@@ -26,3 +26,28 @@
 <p align="center">
   <b>Learning • Building • Growing 🚀</b>
 </p>
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,php,mysql,git,github,vscode" />
+</p>
+
+---
+
+## 📌 What I'm Working On
+
+- Learning new programming concepts.
+- Improving my problem-solving skills.
+- Building practical development projects.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/poojadbuilds">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
