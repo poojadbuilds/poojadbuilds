@@ -65,3 +65,6 @@
 <p align="center">
   <i>✨ Thanks for visiting my profile! Keep Learning, Keep Building. ✨</i>
 </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Pooja%20Dhulgande&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=18" width="100%" />
+</p>
