@@ -71,3 +71,29 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Aspiring+Software+Developer;Learning+%7C+Building+%7C+Growing" />
 </p>
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>🌐 Portfolio Website</h3>
+<p>My personal developer portfolio website.</p>
+</td>
+<td width="50%">
+<h3>🎓 Student Management System</h3>
+<p>A project to manage student information and records.</p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🌾 Krushi Help App</h3>
+<p>A concept for helping farmers with useful information.</p>
+</td>
+<td width="50%">
+<h3>💻 Programming Practice</h3>
+<p>My programming learning and practice repository.</p>
+</td>
+</tr>
+</table>
